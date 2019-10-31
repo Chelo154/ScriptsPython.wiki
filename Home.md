@@ -4,4 +4,4 @@ La idea de este repositorio es juntar un conjunto de Scripts Utiles en Python
 Version Inicial
 
 ## ConversorAscii  
-    #### convierte una palabra en Ascii
+   ### _convierte una palabra en Ascii_
